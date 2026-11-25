@@ -1,3 +1,6 @@
+# These definitions require a separate include in Android.mk. The DerpFest 17
+# product currently builds without these OMC modules.
+
 LOCAL_PATH := $(call my-dir)
 
 include $(CLEAR_VARS)
