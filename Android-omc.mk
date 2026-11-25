@@ -4,7 +4,7 @@
 LOCAL_PATH := $(call my-dir)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_BRI_conf_cscfeature_xml
+LOCAL_MODULE := wisdom_omc_BRI_conf_cscfeature_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := cscfeature.xml
@@ -13,7 +13,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/BRI/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_BRI_conf_cscfeature_network_xml
+LOCAL_MODULE := wisdom_omc_BRI_conf_cscfeature_network_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := cscfeature_network.xml
@@ -22,7 +22,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/BRI/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_BRI_conf_customer_xml
+LOCAL_MODULE := wisdom_omc_BRI_conf_customer_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := customer.xml
@@ -31,7 +31,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/BRI/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_BRI_conf_omc_info
+LOCAL_MODULE := wisdom_omc_BRI_conf_omc_info
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := omc.info
@@ -40,7 +40,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/BRI/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_BRI_etc_BRI_keystrings_dat
+LOCAL_MODULE := wisdom_omc_BRI_etc_BRI_keystrings_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := BRI_keystrings.dat
@@ -49,7 +49,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/BRI/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_BRI_etc_byoddeletepackagenames_txt
+LOCAL_MODULE := wisdom_omc_BRI_etc_byoddeletepackagenames_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := byoddeletepackagenames.txt
@@ -58,7 +58,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/BRI/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_BRI_etc_contents_db
+LOCAL_MODULE := wisdom_omc_BRI_etc_contents_db
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := contents.db
@@ -67,7 +67,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/BRI/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_BRI_etc_default_application_order_xml
+LOCAL_MODULE := wisdom_omc_BRI_etc_default_application_order_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_application_order.xml
@@ -76,7 +76,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/BRI/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_BRI_etc_default_workspace_xml
+LOCAL_MODULE := wisdom_omc_BRI_etc_default_workspace_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace.xml
@@ -85,7 +85,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/BRI/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_BRI_etc_default_workspace_guest_xml
+LOCAL_MODULE := wisdom_omc_BRI_etc_default_workspace_guest_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace_guest.xml
@@ -94,7 +94,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/BRI/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_BRI_etc_default_workspace_homeonly_xml
+LOCAL_MODULE := wisdom_omc_BRI_etc_default_workspace_homeonly_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace_homeonly.xml
@@ -103,7 +103,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/BRI/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_BRI_etc_enforceskippingpackages_txt
+LOCAL_MODULE := wisdom_omc_BRI_etc_enforceskippingpackages_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := enforceskippingpackages.txt
@@ -112,7 +112,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/BRI/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_BRI_etc_hidden_apks_list_txt
+LOCAL_MODULE := wisdom_omc_BRI_etc_hidden_apks_list_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := hidden_apks_list.txt
@@ -121,7 +121,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/BRI/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_BRI_etc_sales_code_dat
+LOCAL_MODULE := wisdom_omc_BRI_etc_sales_code_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := sales_code.dat
@@ -130,7 +130,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/BRI/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_BRI_opt_appres_json
+LOCAL_MODULE := wisdom_omc_BRI_opt_appres_json
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := appres.json
@@ -139,7 +139,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/BRI/opt
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CAM_conf_cscfeature_xml
+LOCAL_MODULE := wisdom_omc_CAM_conf_cscfeature_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := cscfeature.xml
@@ -148,7 +148,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CAM/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CAM_conf_cscfeature_network_xml
+LOCAL_MODULE := wisdom_omc_CAM_conf_cscfeature_network_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := cscfeature_network.xml
@@ -157,7 +157,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CAM/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CAM_conf_customer_xml
+LOCAL_MODULE := wisdom_omc_CAM_conf_customer_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := customer.xml
@@ -166,7 +166,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CAM/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CAM_conf_omc_info
+LOCAL_MODULE := wisdom_omc_CAM_conf_omc_info
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := omc.info
@@ -175,7 +175,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CAM/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CAM_etc_CAM_keystrings_dat
+LOCAL_MODULE := wisdom_omc_CAM_etc_CAM_keystrings_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := CAM_keystrings.dat
@@ -184,7 +184,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CAM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CAM_etc_byoddeletepackagenames_txt
+LOCAL_MODULE := wisdom_omc_CAM_etc_byoddeletepackagenames_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := byoddeletepackagenames.txt
@@ -193,7 +193,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CAM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CAM_etc_contents_db
+LOCAL_MODULE := wisdom_omc_CAM_etc_contents_db
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := contents.db
@@ -202,7 +202,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CAM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CAM_etc_default_application_order_xml
+LOCAL_MODULE := wisdom_omc_CAM_etc_default_application_order_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_application_order.xml
@@ -211,7 +211,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CAM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CAM_etc_default_workspace_xml
+LOCAL_MODULE := wisdom_omc_CAM_etc_default_workspace_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace.xml
@@ -220,7 +220,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CAM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CAM_etc_default_workspace_guest_xml
+LOCAL_MODULE := wisdom_omc_CAM_etc_default_workspace_guest_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace_guest.xml
@@ -229,7 +229,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CAM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CAM_etc_default_workspace_homeonly_xml
+LOCAL_MODULE := wisdom_omc_CAM_etc_default_workspace_homeonly_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace_homeonly.xml
@@ -238,7 +238,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CAM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CAM_etc_enforcedeletepackage_txt
+LOCAL_MODULE := wisdom_omc_CAM_etc_enforcedeletepackage_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := enforcedeletepackage.txt
@@ -247,7 +247,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CAM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CAM_etc_enforceskippingpackages_txt
+LOCAL_MODULE := wisdom_omc_CAM_etc_enforceskippingpackages_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := enforceskippingpackages.txt
@@ -256,7 +256,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CAM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CAM_etc_hidden_apks_list_txt
+LOCAL_MODULE := wisdom_omc_CAM_etc_hidden_apks_list_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := hidden_apks_list.txt
@@ -265,7 +265,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CAM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CAM_etc_language_xml
+LOCAL_MODULE := wisdom_omc_CAM_etc_language_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := language.xml
@@ -274,7 +274,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CAM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CAM_etc_sales_code_dat
+LOCAL_MODULE := wisdom_omc_CAM_etc_sales_code_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := sales_code.dat
@@ -283,7 +283,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CAM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CPW_conf_cscfeature_xml
+LOCAL_MODULE := wisdom_omc_CPW_conf_cscfeature_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := cscfeature.xml
@@ -292,7 +292,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CPW/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CPW_conf_cscfeature_network_xml
+LOCAL_MODULE := wisdom_omc_CPW_conf_cscfeature_network_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := cscfeature_network.xml
@@ -301,7 +301,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CPW/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CPW_conf_customer_xml
+LOCAL_MODULE := wisdom_omc_CPW_conf_customer_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := customer.xml
@@ -310,7 +310,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CPW/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CPW_conf_omc_info
+LOCAL_MODULE := wisdom_omc_CPW_conf_omc_info
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := omc.info
@@ -319,7 +319,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CPW/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CPW_etc_CPW_keystrings_dat
+LOCAL_MODULE := wisdom_omc_CPW_etc_CPW_keystrings_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := CPW_keystrings.dat
@@ -328,7 +328,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CPW/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CPW_etc_byoddeletepackagenames_txt
+LOCAL_MODULE := wisdom_omc_CPW_etc_byoddeletepackagenames_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := byoddeletepackagenames.txt
@@ -337,7 +337,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CPW/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CPW_etc_contents_db
+LOCAL_MODULE := wisdom_omc_CPW_etc_contents_db
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := contents.db
@@ -346,7 +346,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CPW/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CPW_etc_default_application_order_xml
+LOCAL_MODULE := wisdom_omc_CPW_etc_default_application_order_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_application_order.xml
@@ -355,7 +355,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CPW/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CPW_etc_default_workspace_xml
+LOCAL_MODULE := wisdom_omc_CPW_etc_default_workspace_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace.xml
@@ -364,7 +364,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CPW/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CPW_etc_default_workspace_guest_xml
+LOCAL_MODULE := wisdom_omc_CPW_etc_default_workspace_guest_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace_guest.xml
@@ -373,7 +373,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CPW/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CPW_etc_enforcedeletepackage_txt
+LOCAL_MODULE := wisdom_omc_CPW_etc_enforcedeletepackage_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := enforcedeletepackage.txt
@@ -382,7 +382,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CPW/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CPW_etc_enforceskippingpackages_txt
+LOCAL_MODULE := wisdom_omc_CPW_etc_enforceskippingpackages_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := enforceskippingpackages.txt
@@ -391,7 +391,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CPW/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CPW_etc_hidden_apks_list_txt
+LOCAL_MODULE := wisdom_omc_CPW_etc_hidden_apks_list_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := hidden_apks_list.txt
@@ -400,7 +400,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CPW/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CPW_etc_sales_code_dat
+LOCAL_MODULE := wisdom_omc_CPW_etc_sales_code_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := sales_code.dat
@@ -409,7 +409,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/CPW/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_CSCVersion_txt
+LOCAL_MODULE := wisdom_omc_CSCVersion_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := CSCVersion.txt
@@ -418,7 +418,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_LAO_conf_cscfeature_xml
+LOCAL_MODULE := wisdom_omc_LAO_conf_cscfeature_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := cscfeature.xml
@@ -427,7 +427,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/LAO/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_LAO_conf_cscfeature_network_xml
+LOCAL_MODULE := wisdom_omc_LAO_conf_cscfeature_network_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := cscfeature_network.xml
@@ -436,7 +436,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/LAO/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_LAO_conf_customer_xml
+LOCAL_MODULE := wisdom_omc_LAO_conf_customer_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := customer.xml
@@ -445,7 +445,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/LAO/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_LAO_conf_omc_info
+LOCAL_MODULE := wisdom_omc_LAO_conf_omc_info
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := omc.info
@@ -454,7 +454,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/LAO/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_LAO_etc_LAO_keystrings_dat
+LOCAL_MODULE := wisdom_omc_LAO_etc_LAO_keystrings_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := LAO_keystrings.dat
@@ -463,7 +463,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/LAO/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_LAO_etc_byoddeletepackagenames_txt
+LOCAL_MODULE := wisdom_omc_LAO_etc_byoddeletepackagenames_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := byoddeletepackagenames.txt
@@ -472,7 +472,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/LAO/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_LAO_etc_contents_db
+LOCAL_MODULE := wisdom_omc_LAO_etc_contents_db
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := contents.db
@@ -481,7 +481,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/LAO/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_LAO_etc_default_application_order_xml
+LOCAL_MODULE := wisdom_omc_LAO_etc_default_application_order_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_application_order.xml
@@ -490,7 +490,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/LAO/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_LAO_etc_default_workspace_xml
+LOCAL_MODULE := wisdom_omc_LAO_etc_default_workspace_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace.xml
@@ -499,7 +499,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/LAO/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_LAO_etc_default_workspace_homeonly_xml
+LOCAL_MODULE := wisdom_omc_LAO_etc_default_workspace_homeonly_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace_homeonly.xml
@@ -508,7 +508,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/LAO/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_LAO_etc_enforcedeletepackage_txt
+LOCAL_MODULE := wisdom_omc_LAO_etc_enforcedeletepackage_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := enforcedeletepackage.txt
@@ -517,7 +517,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/LAO/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_LAO_etc_enforceskippingpackages_txt
+LOCAL_MODULE := wisdom_omc_LAO_etc_enforceskippingpackages_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := enforceskippingpackages.txt
@@ -526,7 +526,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/LAO/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_LAO_etc_hidden_apks_list_txt
+LOCAL_MODULE := wisdom_omc_LAO_etc_hidden_apks_list_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := hidden_apks_list.txt
@@ -535,7 +535,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/LAO/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_LAO_etc_language_xml
+LOCAL_MODULE := wisdom_omc_LAO_etc_language_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := language.xml
@@ -544,7 +544,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/LAO/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_LAO_etc_sales_code_dat
+LOCAL_MODULE := wisdom_omc_LAO_etc_sales_code_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := sales_code.dat
@@ -553,7 +553,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/LAO/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_LAO_opt_appres_json
+LOCAL_MODULE := wisdom_omc_LAO_opt_appres_json
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := appres.json
@@ -562,7 +562,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/LAO/opt
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_MYM_conf_cscfeature_xml
+LOCAL_MODULE := wisdom_omc_MYM_conf_cscfeature_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := cscfeature.xml
@@ -571,7 +571,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/MYM/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_MYM_conf_cscfeature_network_xml
+LOCAL_MODULE := wisdom_omc_MYM_conf_cscfeature_network_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := cscfeature_network.xml
@@ -580,7 +580,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/MYM/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_MYM_conf_customer_xml
+LOCAL_MODULE := wisdom_omc_MYM_conf_customer_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := customer.xml
@@ -589,7 +589,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/MYM/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_MYM_conf_omc_info
+LOCAL_MODULE := wisdom_omc_MYM_conf_omc_info
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := omc.info
@@ -598,7 +598,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/MYM/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_MYM_etc_MYM_keystrings_dat
+LOCAL_MODULE := wisdom_omc_MYM_etc_MYM_keystrings_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := MYM_keystrings.dat
@@ -607,7 +607,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/MYM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_MYM_etc_byoddeletepackagenames_txt
+LOCAL_MODULE := wisdom_omc_MYM_etc_byoddeletepackagenames_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := byoddeletepackagenames.txt
@@ -616,7 +616,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/MYM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_MYM_etc_contents_db
+LOCAL_MODULE := wisdom_omc_MYM_etc_contents_db
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := contents.db
@@ -625,7 +625,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/MYM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_MYM_etc_default_application_order_xml
+LOCAL_MODULE := wisdom_omc_MYM_etc_default_application_order_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_application_order.xml
@@ -634,7 +634,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/MYM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_MYM_etc_default_workspace_xml
+LOCAL_MODULE := wisdom_omc_MYM_etc_default_workspace_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace.xml
@@ -643,7 +643,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/MYM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_MYM_etc_default_workspace_guest_xml
+LOCAL_MODULE := wisdom_omc_MYM_etc_default_workspace_guest_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace_guest.xml
@@ -652,7 +652,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/MYM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_MYM_etc_default_workspace_homeonly_xml
+LOCAL_MODULE := wisdom_omc_MYM_etc_default_workspace_homeonly_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace_homeonly.xml
@@ -661,7 +661,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/MYM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_MYM_etc_enforcedeletepackage_txt
+LOCAL_MODULE := wisdom_omc_MYM_etc_enforcedeletepackage_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := enforcedeletepackage.txt
@@ -670,7 +670,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/MYM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_MYM_etc_enforceskippingpackages_txt
+LOCAL_MODULE := wisdom_omc_MYM_etc_enforceskippingpackages_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := enforceskippingpackages.txt
@@ -679,7 +679,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/MYM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_MYM_etc_hidden_apks_list_txt
+LOCAL_MODULE := wisdom_omc_MYM_etc_hidden_apks_list_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := hidden_apks_list.txt
@@ -688,7 +688,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/MYM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_MYM_etc_language_xml
+LOCAL_MODULE := wisdom_omc_MYM_etc_language_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := language.xml
@@ -697,7 +697,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/MYM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_MYM_etc_sales_code_dat
+LOCAL_MODULE := wisdom_omc_MYM_etc_sales_code_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := sales_code.dat
@@ -706,7 +706,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/MYM/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_MYM_opt_appres_json
+LOCAL_MODULE := wisdom_omc_MYM_opt_appres_json
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := appres.json
@@ -715,7 +715,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/MYM/opt
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_SW_Configuration_xml
+LOCAL_MODULE := wisdom_omc_SW_Configuration_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := SW_Configuration.xml
@@ -724,7 +724,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_THL_conf_cscfeature_xml
+LOCAL_MODULE := wisdom_omc_THL_conf_cscfeature_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := cscfeature.xml
@@ -733,7 +733,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/THL/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_THL_conf_cscfeature_network_xml
+LOCAL_MODULE := wisdom_omc_THL_conf_cscfeature_network_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := cscfeature_network.xml
@@ -742,7 +742,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/THL/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_THL_conf_customer_xml
+LOCAL_MODULE := wisdom_omc_THL_conf_customer_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := customer.xml
@@ -751,7 +751,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/THL/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_THL_conf_omc_info
+LOCAL_MODULE := wisdom_omc_THL_conf_omc_info
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := omc.info
@@ -760,7 +760,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/THL/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_THL_etc_THL_keystrings_dat
+LOCAL_MODULE := wisdom_omc_THL_etc_THL_keystrings_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := THL_keystrings.dat
@@ -769,7 +769,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/THL/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_THL_etc_byoddeletepackagenames_txt
+LOCAL_MODULE := wisdom_omc_THL_etc_byoddeletepackagenames_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := byoddeletepackagenames.txt
@@ -778,7 +778,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/THL/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_THL_etc_contents_db
+LOCAL_MODULE := wisdom_omc_THL_etc_contents_db
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := contents.db
@@ -787,7 +787,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/THL/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_THL_etc_default_application_order_xml
+LOCAL_MODULE := wisdom_omc_THL_etc_default_application_order_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_application_order.xml
@@ -796,7 +796,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/THL/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_THL_etc_default_workspace_xml
+LOCAL_MODULE := wisdom_omc_THL_etc_default_workspace_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace.xml
@@ -805,7 +805,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/THL/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_THL_etc_default_workspace_guest_xml
+LOCAL_MODULE := wisdom_omc_THL_etc_default_workspace_guest_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace_guest.xml
@@ -814,7 +814,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/THL/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_THL_etc_default_workspace_homeonly_xml
+LOCAL_MODULE := wisdom_omc_THL_etc_default_workspace_homeonly_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace_homeonly.xml
@@ -823,7 +823,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/THL/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_THL_etc_enforceskippingpackages_txt
+LOCAL_MODULE := wisdom_omc_THL_etc_enforceskippingpackages_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := enforceskippingpackages.txt
@@ -832,7 +832,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/THL/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_THL_etc_hidden_apks_list_txt
+LOCAL_MODULE := wisdom_omc_THL_etc_hidden_apks_list_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := hidden_apks_list.txt
@@ -841,7 +841,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/THL/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_THL_etc_language_xml
+LOCAL_MODULE := wisdom_omc_THL_etc_language_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := language.xml
@@ -850,7 +850,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/THL/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_THL_etc_sales_code_dat
+LOCAL_MODULE := wisdom_omc_THL_etc_sales_code_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := sales_code.dat
@@ -859,7 +859,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/THL/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_THL_etc_wifi_cred_conf
+LOCAL_MODULE := wisdom_omc_THL_etc_wifi_cred_conf
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := cred.conf
@@ -868,7 +868,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/THL/etc/wifi
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_THL_opt_appres_json
+LOCAL_MODULE := wisdom_omc_THL_opt_appres_json
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := appres.json
@@ -877,7 +877,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/THL/opt
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XME_conf_cscfeature_xml
+LOCAL_MODULE := wisdom_omc_XME_conf_cscfeature_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := cscfeature.xml
@@ -886,7 +886,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XME/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XME_conf_cscfeature_network_xml
+LOCAL_MODULE := wisdom_omc_XME_conf_cscfeature_network_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := cscfeature_network.xml
@@ -895,7 +895,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XME/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XME_conf_customer_xml
+LOCAL_MODULE := wisdom_omc_XME_conf_customer_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := customer.xml
@@ -904,7 +904,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XME/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XME_conf_omc_info
+LOCAL_MODULE := wisdom_omc_XME_conf_omc_info
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := omc.info
@@ -913,7 +913,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XME/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XME_etc_XME_keystrings_dat
+LOCAL_MODULE := wisdom_omc_XME_etc_XME_keystrings_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := XME_keystrings.dat
@@ -922,7 +922,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XME/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XME_etc_byoddeletepackagenames_txt
+LOCAL_MODULE := wisdom_omc_XME_etc_byoddeletepackagenames_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := byoddeletepackagenames.txt
@@ -931,7 +931,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XME/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XME_etc_contents_db
+LOCAL_MODULE := wisdom_omc_XME_etc_contents_db
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := contents.db
@@ -940,7 +940,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XME/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XME_etc_default_application_order_xml
+LOCAL_MODULE := wisdom_omc_XME_etc_default_application_order_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_application_order.xml
@@ -949,7 +949,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XME/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XME_etc_default_workspace_xml
+LOCAL_MODULE := wisdom_omc_XME_etc_default_workspace_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace.xml
@@ -958,7 +958,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XME/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XME_etc_default_workspace_guest_xml
+LOCAL_MODULE := wisdom_omc_XME_etc_default_workspace_guest_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace_guest.xml
@@ -967,7 +967,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XME/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XME_etc_default_workspace_homeonly_xml
+LOCAL_MODULE := wisdom_omc_XME_etc_default_workspace_homeonly_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace_homeonly.xml
@@ -976,7 +976,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XME/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XME_etc_enforceskippingpackages_txt
+LOCAL_MODULE := wisdom_omc_XME_etc_enforceskippingpackages_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := enforceskippingpackages.txt
@@ -985,7 +985,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XME/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XME_etc_hidden_apks_list_txt
+LOCAL_MODULE := wisdom_omc_XME_etc_hidden_apks_list_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := hidden_apks_list.txt
@@ -994,7 +994,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XME/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XME_etc_language_xml
+LOCAL_MODULE := wisdom_omc_XME_etc_language_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := language.xml
@@ -1003,7 +1003,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XME/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XME_etc_regulatory_info_png
+LOCAL_MODULE := wisdom_omc_XME_etc_regulatory_info_png
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := regulatory_info.png
@@ -1012,7 +1012,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XME/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XME_etc_sales_code_dat
+LOCAL_MODULE := wisdom_omc_XME_etc_sales_code_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := sales_code.dat
@@ -1021,7 +1021,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XME/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_conf_cscfeature_xml
+LOCAL_MODULE := wisdom_omc_XTC_conf_cscfeature_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := cscfeature.xml
@@ -1030,7 +1030,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_conf_cscfeature_network_xml
+LOCAL_MODULE := wisdom_omc_XTC_conf_cscfeature_network_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := cscfeature_network.xml
@@ -1039,7 +1039,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_conf_customer_xml
+LOCAL_MODULE := wisdom_omc_XTC_conf_customer_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := customer.xml
@@ -1048,7 +1048,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_conf_omc_info
+LOCAL_MODULE := wisdom_omc_XTC_conf_omc_info
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := omc.info
@@ -1057,7 +1057,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_etc_XTC_keystrings_dat
+LOCAL_MODULE := wisdom_omc_XTC_etc_XTC_keystrings_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := XTC_keystrings.dat
@@ -1066,7 +1066,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_etc_byoddeletepackagenames_txt
+LOCAL_MODULE := wisdom_omc_XTC_etc_byoddeletepackagenames_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := byoddeletepackagenames.txt
@@ -1075,7 +1075,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_etc_contact_us_txt
+LOCAL_MODULE := wisdom_omc_XTC_etc_contact_us_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := contact_us.txt
@@ -1084,7 +1084,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_etc_contents_db
+LOCAL_MODULE := wisdom_omc_XTC_etc_contents_db
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := contents.db
@@ -1093,7 +1093,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_etc_default_application_order_xml
+LOCAL_MODULE := wisdom_omc_XTC_etc_default_application_order_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_application_order.xml
@@ -1102,7 +1102,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_etc_default_workspace_xml
+LOCAL_MODULE := wisdom_omc_XTC_etc_default_workspace_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace.xml
@@ -1111,7 +1111,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_etc_default_workspace_guest_xml
+LOCAL_MODULE := wisdom_omc_XTC_etc_default_workspace_guest_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace_guest.xml
@@ -1120,7 +1120,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_etc_default_workspace_homeonly_xml
+LOCAL_MODULE := wisdom_omc_XTC_etc_default_workspace_homeonly_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace_homeonly.xml
@@ -1129,7 +1129,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_etc_enforceskippingpackages_txt
+LOCAL_MODULE := wisdom_omc_XTC_etc_enforceskippingpackages_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := enforceskippingpackages.txt
@@ -1138,7 +1138,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_etc_general_terms_txt
+LOCAL_MODULE := wisdom_omc_XTC_etc_general_terms_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := general_terms.txt
@@ -1147,7 +1147,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_etc_hidden_apks_list_txt
+LOCAL_MODULE := wisdom_omc_XTC_etc_hidden_apks_list_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := hidden_apks_list.txt
@@ -1156,7 +1156,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_etc_ntc_image_png
+LOCAL_MODULE := wisdom_omc_XTC_etc_ntc_image_png
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := ntc_image.png
@@ -1165,7 +1165,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_etc_product_warranty_txt
+LOCAL_MODULE := wisdom_omc_XTC_etc_product_warranty_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := product_warranty.txt
@@ -1174,7 +1174,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_etc_sales_code_dat
+LOCAL_MODULE := wisdom_omc_XTC_etc_sales_code_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := sales_code.dat
@@ -1183,7 +1183,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_etc_warranty_exceptions_txt
+LOCAL_MODULE := wisdom_omc_XTC_etc_warranty_exceptions_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := warranty_exceptions.txt
@@ -1192,7 +1192,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XTC_opt_appres_json
+LOCAL_MODULE := wisdom_omc_XTC_opt_appres_json
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := appres.json
@@ -1201,7 +1201,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XTC/opt
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XXV_conf_cscfeature_xml
+LOCAL_MODULE := wisdom_omc_XXV_conf_cscfeature_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := cscfeature.xml
@@ -1210,7 +1210,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XXV/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XXV_conf_cscfeature_network_xml
+LOCAL_MODULE := wisdom_omc_XXV_conf_cscfeature_network_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := cscfeature_network.xml
@@ -1219,7 +1219,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XXV/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XXV_conf_customer_xml
+LOCAL_MODULE := wisdom_omc_XXV_conf_customer_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := customer.xml
@@ -1228,7 +1228,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XXV/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XXV_conf_omc_info
+LOCAL_MODULE := wisdom_omc_XXV_conf_omc_info
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := omc.info
@@ -1237,7 +1237,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XXV/conf
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XXV_etc_XXV_keystrings_dat
+LOCAL_MODULE := wisdom_omc_XXV_etc_XXV_keystrings_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := XXV_keystrings.dat
@@ -1246,7 +1246,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XXV/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XXV_etc_byoddeletepackagenames_txt
+LOCAL_MODULE := wisdom_omc_XXV_etc_byoddeletepackagenames_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := byoddeletepackagenames.txt
@@ -1255,7 +1255,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XXV/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XXV_etc_contents_db
+LOCAL_MODULE := wisdom_omc_XXV_etc_contents_db
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := contents.db
@@ -1264,7 +1264,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XXV/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XXV_etc_default_application_order_xml
+LOCAL_MODULE := wisdom_omc_XXV_etc_default_application_order_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_application_order.xml
@@ -1273,7 +1273,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XXV/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XXV_etc_default_workspace_xml
+LOCAL_MODULE := wisdom_omc_XXV_etc_default_workspace_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace.xml
@@ -1282,7 +1282,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XXV/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XXV_etc_default_workspace_guest_xml
+LOCAL_MODULE := wisdom_omc_XXV_etc_default_workspace_guest_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace_guest.xml
@@ -1291,7 +1291,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XXV/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XXV_etc_default_workspace_homeonly_xml
+LOCAL_MODULE := wisdom_omc_XXV_etc_default_workspace_homeonly_xml
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := default_workspace_homeonly.xml
@@ -1300,7 +1300,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XXV/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XXV_etc_enforceskippingpackages_txt
+LOCAL_MODULE := wisdom_omc_XXV_etc_enforceskippingpackages_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := enforceskippingpackages.txt
@@ -1309,7 +1309,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XXV/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XXV_etc_hidden_apks_list_txt
+LOCAL_MODULE := wisdom_omc_XXV_etc_hidden_apks_list_txt
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := hidden_apks_list.txt
@@ -1318,7 +1318,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XXV/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XXV_etc_sales_code_dat
+LOCAL_MODULE := wisdom_omc_XXV_etc_sales_code_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := sales_code.dat
@@ -1327,7 +1327,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XXV/etc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_XXV_opt_appres_json
+LOCAL_MODULE := wisdom_omc_XXV_opt_appres_json
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := appres.json
@@ -1336,7 +1336,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc/XXV/opt
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_code
+LOCAL_MODULE := wisdom_omc_code
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := code
@@ -1345,7 +1345,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_omc_b2b_list
+LOCAL_MODULE := wisdom_omc_omc_b2b_list
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := omc_b2b_list
@@ -1354,7 +1354,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_omc_data_json
+LOCAL_MODULE := wisdom_omc_omc_data_json
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := omc_data.json
@@ -1363,7 +1363,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_sales_code_dat
+LOCAL_MODULE := wisdom_omc_sales_code_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := sales_code.dat
@@ -1372,7 +1372,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT)/omc
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := p205_omc_sales_code_list_dat
+LOCAL_MODULE := wisdom_omc_sales_code_list_dat
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_STEM := sales_code_list.dat

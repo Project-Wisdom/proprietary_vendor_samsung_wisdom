@@ -45,15 +45,8 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/wisdom/proprietary/vendor/firmware/setfile_5e9.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/setfile_5e9.bin
 
 PRODUCT_PACKAGES += \
-    android.hardware.camera.provider@2.4-legacy.p205 \
-    android.hardware.camera.provider@2.5-legacy.p205 \
-    camera.device@1.0-impl.p205 \
-    camera.device@3.2-impl.p205 \
-    camera.device@3.3-impl.p205 \
-    camera.device@3.4-impl.p205 \
-    camera.device@3.5-impl.p205 \
     camera.exynos7904 \
-    vendor.samsung.hardware.camera.provider@4.0-impl.p205 \
+    vendor.samsung.hardware.camera.provider@4.0-impl.wisdom \
     libMcClient \
     libOpenCv.camera.samsung \
     libSEF.quram \
@@ -66,7 +59,14 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.camera.device@5.0-impl \
     vendor.samsung.hardware.camera.device@5.0 \
     vendor.samsung.hardware.camera.provider@4.0-legacy \
-    vendor.samsung.hardware.camera.provider@4.0.p205 \
+    wisdom.camera.provider@2.4 \
+    wisdom.camera.provider@2.5 \
+    wisdom.camera.provider@4.0 \
+    wisdom.camera@1.0-impl \
+    wisdom.camera@3.2-impl \
+    wisdom.camera@3.3-impl \
+    wisdom.camera@3.4-impl \
+    wisdom.camera@3.5-impl \
     libgiantmscl \
     liboemcrypto \
     gatekeeper.exynos7904 \
