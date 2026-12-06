@@ -13,19 +13,19 @@ on post-fs-data
     chmod 0660 /sys/module/scsc_bt/parameters/force_crash
 
     chown system system /dev/s5n2560udi0
-    chmod 0666 /dev/s5n2560udi0
+    chmod 0660 /dev/s5n2560udi0
     chown wifi wifi /dev/mx_0_debug_sampler
-    chmod 0666 /dev/mx_0_debug_sampler
+    chmod 0660 /dev/mx_0_debug_sampler
     chown wifi wifi /dev/mx_0_m4_gdb
-    chmod 0666 /dev/mx_0_m4_gdb
+    chmod 0660 /dev/mx_0_m4_gdb
     chown wifi wifi /dev/mx_0_mmap
-    chmod 0666 /dev/mx_0_mmap
+    chmod 0660 /dev/mx_0_mmap
     chown wifi wifi /dev/mx_0_r4_gdb
-    chmod 0666 /dev/mx_0_r4_gdb
+    chmod 0660 /dev/mx_0_r4_gdb
     chown wifi wifi /dev/mx_client_test_0
-    chmod 0666 /dev/mx_client_test_0	
+    chmod 0660 /dev/mx_client_test_0
     chown wifi wifi /dev/scsc_log_collector_0
-    chmod 0666 /dev/scsc_log_collector_0 
+    chmod 0660 /dev/scsc_log_collector_0
     chown wifi wifi /sys/wifi/memdump
     chmod 0644 /sys/wifi/memdump
 
